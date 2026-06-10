@@ -1,0 +1,1 @@
+{ "name": "enhance-e2e-loopback", "private": true, "scripts": { "dev": "node server.mjs" } }
